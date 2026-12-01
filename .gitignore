@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Never commit icon artwork you don't own (e.g. Apple's app icons)
+*.png
+*.icns
+*.webp
+!docs/**/*.png

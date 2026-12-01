@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Icon Studio
+Comment=Style app icons like macOS: Default, Dark, Clear, Tinted, Liquid Glass
+Exec=@EXEC@
+Icon=preferences-desktop-icons
+Terminal=false
+Categories=Settings;DesktopSettings;Qt;KDE;
+Keywords=icons;theme;macos;clear;tinted;liquid;glass;
